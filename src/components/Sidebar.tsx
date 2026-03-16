@@ -40,11 +40,21 @@ export default function Sidebar() {
       </div>
 
       <button
-        onClick={logout}
-        className="mt-8 bg-red-500 px-4 py-2 rounded"
-      >
-        Logout
-      </button>
+  onClick={logout}
+  className="
+  mt-8
+  px-6 py-3
+  text-white font-semibold
+  bg-gradient-to-r from-green-500 to-emerald-600
+  rounded-[50px_20px_50px_20px]
+  shadow-lg shadow-green-900/30
+  hover:scale-105
+  hover:shadow-xl
+  transition-all duration-300
+  "
+>
+  🌿 Logout
+</button>
 
     </div>
   );

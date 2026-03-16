@@ -66,7 +66,7 @@ export default function Signup() {
           <div>
             <label className="mb-1 block text-sm text-slate-700">Phone Number</label>
             <input
-              placeholder="(555) 123-4567"
+              placeholder="+91 9876543210"
               value={phone_number}
               onChange={(e) => setPhone(e.target.value)}
               className="w-full rounded-xl border border-slate-300 bg-white p-2.5 text-sm text-slate-900 outline-none focus:border-sky-500 focus:ring-2 focus:ring-sky-200"
